@@ -1,0 +1,51 @@
+/* Granite Ghosts — the page is a dark clubhouse wall; the canvas is the sheet. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(1200px 500px at 50% -10%, #173a4d 0%, #0a1c2b 55%, #050f18 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #eaf4f8;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+}
+
+#stage {
+  width: min(1280px, 100%);
+  line-height: 0;
+}
+
+#rink {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.65),
+    0 0 0 1px rgba(160, 220, 240, 0.18),
+    0 0 90px rgba(64, 224, 178, 0.12);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  line-height: 1.5;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+@media (max-width: 640px) {
+  body { padding: 4px; }
+  #rink { border-radius: 6px; }
+}
